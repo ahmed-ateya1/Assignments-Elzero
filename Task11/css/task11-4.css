@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+    padding: 10px;
+    background-color: #EEE;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.parent div {
+    color: white;
+    background-color: #009688;
+    width: 5%;
+    height: calc(90% / 3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent .two {
+    align-self: flex-start;
+    width: 50%;
+}

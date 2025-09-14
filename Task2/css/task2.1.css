@@ -1,0 +1,33 @@
+.shape1 {
+    display: inline-block;
+    background-color: #eeeeee;
+    border: 5px solid red;
+    outline: 3px solid black;
+    padding: 5px;
+    margin: 5px;
+
+}
+
+.shape2 {
+    display: inline-block;
+    background-color: #eeeeee;
+    border-top: 5px solid blue;
+    border-bottom: 5px solid blue;
+    border-right: 5px solid green;
+    border-left: 5px solid green;
+    outline: 3px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+
+.shape3 {
+    display: inline-block;
+    background-color: #eeeeee;
+    padding: 5px;
+    border-top: 5px dashed red;
+    border-bottom: 5px solid blue;
+    border-right: 5px dashed green;
+    border-left: 5px dashed yellow;
+    outline: 3px solid black;
+    margin: 5px;
+}

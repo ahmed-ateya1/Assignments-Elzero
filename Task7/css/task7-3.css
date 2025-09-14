@@ -1,0 +1,59 @@
+.main {
+    background-color: white;
+    width: 400px;
+    margin: 0px auto;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style-type: none;
+}
+
+.decimal {
+    margin-bottom: 5px;
+    padding: 10px;
+    background-color: #eee;
+}
+
+.decimal ol {
+    list-style-type: decimal;
+}
+
+.decimal ol li {
+    padding: 5px;
+    background-color: white;
+    margin: 5px;
+    list-style-position: outside;
+}
+
+.latine {
+    margin-bottom: 5px;
+    padding: 10px;
+    background-color: #eee;
+}
+
+.latine ol {
+    list-style-type: upper-roman;
+}
+
+.latine ol li {
+    padding: 5px;
+    background-color: white;
+    margin: 5px;
+    list-style-position: outside;
+}
+
+.point {
+    margin-bottom: 5px;
+    padding: 10px;
+    background-color: #eee;
+}
+
+.point ul {
+    list-style-type: circle;
+}
+
+.point ul li {
+    padding: 5px;
+    background-color: white;
+    margin: 5px;
+    list-style-position: outside;
+}

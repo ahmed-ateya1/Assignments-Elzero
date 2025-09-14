@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: #EEE;
+    border-radius: 50%;
+    margin: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid #000;
+    float: left;
+    box-shadow: -7px -4px 0px #e91e63,
+        7px 4px 0px #2196f3;
+    counter-increment: ahmed-cala;
+    position: relative;
+}
+
+div::before {
+    content: counter(ahmed-cala);
+    position: absolute;
+    top: -10px;
+    left: 40px;
+    background-color: #000;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    color: white;
+    text-align: center;
+}
+
+div::after {
+    content: "Element";
+    position: absolute;
+    top: 42%;
+    right: 17px;
+}

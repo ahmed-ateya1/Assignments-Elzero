@@ -1,0 +1,20 @@
+.element {
+    width: 400px;
+    padding: 10px;
+    background-color: #eee;
+    outline: 5px solid #eee;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.element-1 {
+    border-left: 5px solid tomato;
+}
+
+.element-2 {
+    visibility: hidden;
+}
+
+.element-3 {
+    border-left: 5px solid lightgreen;
+}

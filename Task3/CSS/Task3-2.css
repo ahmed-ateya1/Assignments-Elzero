@@ -1,0 +1,26 @@
+.one,
+.two,
+.three,
+.four {
+    background-color: rgb(157, 22, 22);
+    padding: 5px;
+    margin: 5px;
+    color: white;
+}
+
+.one {
+    width: fit-content;
+}
+
+.two {
+    width: fit-content;
+}
+
+.three {
+    width: fit-content;
+}
+
+.four {
+    min-width: 100px;
+    max-height: 60px;
+}

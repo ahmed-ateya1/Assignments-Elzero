@@ -1,0 +1,38 @@
+.assign-3-shape-1 {
+    width: 400px;
+    height: 400px;
+    background-color: #eeeeee;
+    background-image: url(../Images/css-assignment-5-8.png);
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+}
+
+.assign-3-shape-2 {
+    width: 400px;
+    height: 400px;
+    background-color: #eeeeee;
+    background-image: url(../Images/css-assignment-5-8.png);
+    background-repeat: repeat-y;
+    background-position: right;
+    margin-bottom: 20px;
+
+}
+
+.assign-3-shape-3 {
+    width: 400px;
+    height: 400px;
+    background-color: #eeeeee;
+    background-image: url(../Images/css-assignment-5-8.png);
+    background-repeat: repeat-x;
+    background-position: bottom;
+    margin-bottom: 20px;
+
+}
+
+.assign-3-shape-4 {
+    width: 400px;
+    height: 400px;
+    background-color: #eeeeee;
+    background-image: url(../Images/css-assignment-5-8.png);
+    background-repeat: repeat;
+}

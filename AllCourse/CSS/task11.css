@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #edeced;
+
+}
+
+.container {
+    width: 800px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container .box {
+    background-color: #fefeff;
+    width: 180px;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.box-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #555454;
+}
+
+.info .number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #555454;
+}
+
+.info .Tera {
+    font-size: 20px;
+    font-weight: bold;
+    color: #555454;
+}
+
+.info .equal {
+    font-size: 14px;
+    color: #555454;
+    margin: 0 5px;
+}
+
+.amount {
+    font-size: 16px;
+    font-weight: bold;
+    color: #555454;
+    margin-top: 10px;
+}
+
+.month {
+    font-size: 14px;
+    color: #555454;
+}
+
+.box::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    border-radius: 50%;
+    background-color: #efefee;
+    left: 150px;
+    top: 10px;
+}
+
+.box:active {
+    border: 2px solid #3B82F6
+}
+
+.box:active::after {
+    background-color: #3B82F6;
+}

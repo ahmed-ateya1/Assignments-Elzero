@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --width-value: 100px;
+    --height-value: 100px;
+}
+
+div {
+    background-color: #EEE;
+    width: var(--width-value);
+    height: var(--height-value);
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ff5722;
+    font-weight: bold;
+    box-shadow: 5px 0px 0 #ff5722, -5px 0px 0 #03a9f4;
+}

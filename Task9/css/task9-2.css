@@ -1,0 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: #EEE;
+    margin: 20px auto;
+    box-shadow: inset 0px 0px 9px #000;
+    border-bottom-left-radius: 54px;
+    border-top-right-radius: 34px;
+    border-top-left-radius: 12px;
+    border-bottom-right-radius: 6px;
+}

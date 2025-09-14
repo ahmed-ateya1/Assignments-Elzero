@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.layout {
+    background-color: #EEE;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: 50px 1fr 50px;
+    grid-template-areas: "header header header header header header header header header header"
+        "main main main main main main main main aside aside"
+        "footer footer footer footer footer footer footer footer footer footer";
+
+}
+
+.layout header {
+    grid-area: header;
+    background-color: #03a9f4;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+}
+
+.layout header::before {
+    content: "Header";
+    margin-left: 10px;
+}
+
+.layout section {
+    grid-area: main;
+    background-color: #ff5722;
+}
+
+.layout aside {
+    grid-area: aside;
+    background-color: #607d8b;
+}
+
+.layout footer {
+    grid-area: footer;
+    background-color: #009688;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+}
+
+.layout section::before {
+    content: "Section";
+    padding: 10px;
+    display: inline-block;
+}
+
+.layout aside::before {
+    content: "Aside";
+    padding: 10px;
+    display: inline-block;
+}
+
+.layout footer::before {
+    content: "Footer";
+    padding: 10px;
+    display: inline-block;
+}

@@ -1,0 +1,55 @@
+/* style.css */
+
+/* === 1. تنسيق أساسي وشكل الجدول === */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 700px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    transition: background-color 0.2s ease-in-out;
+}
+
+thead th {
+    background-color: #f7f7f7;
+    font-weight: bold;
+}
+
+
+tbody tr:hover td {
+    background-color: #e9f5ff;
+}
+
+tbody td:hover {
+    border-color: #007bff;
+    position: relative;
+}
+
+
+table:has(tbody td:nth-child(1):hover) tbody td:nth-child(1) {
+    background-color: #e9f5ff;
+}
+
+table:has(tbody td:nth-child(2):hover) tbody td:nth-child(2) {
+    background-color: #e9f5ff;
+}
+
+table:has(tbody td:nth-child(3):hover) tbody td:nth-child(3) {
+    background-color: #e9f5ff;
+}
